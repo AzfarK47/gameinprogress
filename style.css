@@ -1,0 +1,32 @@
+body {
+    text-align: center;
+    background-color: #222222;
+    color: #ffffff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+/* #play {
+    background: linear-gradient(0deg, #ff0000, #ffff00, #00ff00, #0000ff);
+    animation: background-slide-up 5s linear infinite;
+} */
+
+a {
+    font-size: 2rem;
+    border: 5px, solid;
+    text-decoration: none;
+    color: black;
+    display: block;
+    height: 3rem;
+    width: 7rem;
+    margin: auto;
+    margin-top: 5px;
+}
+
+a:hover {
+    background-color: #333333;
+    cursor: pointer;
+}
